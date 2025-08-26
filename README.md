@@ -103,6 +103,6 @@ Permite cadastrar, listar, editar e remover produtos, registrar **entradas e sa�
 
 ---
 👨‍💻 Autor
-Projeto desenvolvido como parte de disciplina de Engenharia de Software.
+Projeto desenvolvido como parte de disciplina de Desenvolvimento de Sistemas.
 Front-end implementado em Vue 3 por Esther Mynssen.
 
